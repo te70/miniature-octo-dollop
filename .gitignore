@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+bin/
+*.db
+.session_id
+lib64
+*.cfg
+*.h
